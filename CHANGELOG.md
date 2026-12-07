@@ -2,6 +2,13 @@
 
 One section per ISO week, generated from the merged pull requests (ProxmoxAnsible, scripts/changelog.py).
 
+## Week 2026-W49 (30.11. to 06.12.2026)
+
+- Changelog 2026-W48 ([#54](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/54), 30.11.)
+- Lock file maintenance ([#55](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/55), 01.12.)
+- Update ghcr.io/astral-sh/uv Docker tag to v0.13.12 ([#56](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/56), 02.12.)
+- Update ghcr.io/astral-sh/uv Docker tag to v0.13.13 ([#57](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/57), 05.12.)
+
 ## Week 2026-W48 (23.11. to 29.11.2026)
 
 - Changelog 2026-W47 ([#48](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/48), 23.11.)
