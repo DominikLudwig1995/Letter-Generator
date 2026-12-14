@@ -2,6 +2,18 @@
 
 One section per ISO week, generated from the merged pull requests (ProxmoxAnsible, scripts/changelog.py).
 
+## Week 2026-W50 (07.12. to 13.12.2026)
+
+- Changelog 2026-W49 ([#58](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/58), 07.12.)
+- Update docker.io/library/python:3.15-slim Docker digest to 61aca6f ([#59](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/59), 09.12.)
+- Update python:3.15-slim Docker digest to 61aca6f ([#60](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/60), 09.12.)
+- Update docker.io/library/python:3.15-slim Docker digest to 41ffdbb ([#61](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/61), 10.12.)
+- Update python:3.15-slim Docker digest to 41ffdbb ([#62](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/62), 10.12.)
+- Update patch updates ([#63](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/63), 11.12.)
+- Update docker.io/library/python:3.15-slim Docker digest to b70a7fb ([#64](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/64), 12.12.)
+- Update python:3.15-slim Docker digest to b70a7fb ([#65](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/65), 12.12.)
+- Update ghcr.io/astral-sh/uv Docker tag to v0.13.15 ([#66](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/66), 13.12.)
+
 ## Week 2026-W49 (30.11. to 06.12.2026)
 
 - Changelog 2026-W48 ([#54](https://git.hieronymi-ludwig.de/dominik/Letter-Generator/pulls/54), 30.11.)
